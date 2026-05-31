@@ -19,13 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-ADDITIONAL DISCLAIMER (NOT PART OF THE MIT LICENSE):
-
-This software is research and educational material. It is NOT financial advice.
-Backtesting on this codebase concluded that the included strategies do not
-generate alpha on Binance spot majors at retail fees in the 2024-2026 window.
-Running this bot with real capital is at your own risk and may result in loss
-of funds. Do not connect API keys with withdrawal permissions.

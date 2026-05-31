@@ -304,17 +304,13 @@ Kill-switch (`/panic` on Telegram): closes all positions, engages 1-hour cooldow
 
 **This software is research and educational material. It is NOT financial advice.**
 
-The included strategies have been backtested and found to NOT generate alpha on Binance spot majors at retail fees. Running this bot with real capital may result in loss of funds.
+The included strategies have been backtested and found to NOT generate alpha on Binance spot majors at retail fees. See [DISCLAIMER.md](DISCLAIMER.md) for the full risk statement, recommended deployment path, and regulatory notes (EU / Germany / MiCAR).
 
-Recommended path for anyone forking:
-1. Run integration shakedown — confirm wiring works on your machine.
-2. Run V6 daily backtest — reproduce the findings yourself.
-3. **Build new alpha** before deploying any capital. The architecture is the gift; the strategies are the cautionary tale.
-4. Paper-trade for at least 30 days before considering testnet.
-5. Testnet for at least 30 days before considering live.
-6. Start live with a position size you can afford to lose.
-
-Do not connect API keys with withdrawal permissions.
+Quick summary:
+1. Reproduce the research — run the backtests yourself.
+2. **Build new alpha** before deploying capital. The architecture is the gift; the strategies are the cautionary tale.
+3. Paper-trade → testnet → tiny live, in that order, with at least 30 days at each stage.
+4. Never use API keys with withdrawal permissions.
 
 ---
 
