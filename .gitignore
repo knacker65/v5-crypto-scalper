@@ -1,0 +1,84 @@
+# ============================================================
+# Secrets — NEVER commit these
+# ============================================================
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# ============================================================
+# Trading state — private user data
+# ============================================================
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+scalping_*.db
+bot_*.db
+
+# ============================================================
+# Logs — may contain order details, ticker spam, etc.
+# ============================================================
+*.log
+*.log.*
+
+# ============================================================
+# Backtest artifacts — large, downloadable, regenerable
+# ============================================================
+backtest_data/
+backtest_results.db
+ai_training_samples.pkl
+ai_trained_from_backtest.pkl
+models/*.joblib
+models/*.pkl
+models/meta.json
+
+# Keep the models/ directory itself in the repo (with a .gitkeep)
+!models/.gitkeep
+
+# ============================================================
+# Stale V4.4d backup — kept locally for reference, not for git
+# ============================================================
+Aibot/
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ============================================================
+# Virtual environments
+# ============================================================
+.venv/
+venv/
+env/
+ENV/
+
+# ============================================================
+# IDE / OS / tooling state
+# ============================================================
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================================
+# Documentation builds
+# ============================================================
+docs/_build/
+site/
